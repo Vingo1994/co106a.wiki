@@ -2,3 +2,5 @@
 # Logic gates:
    * Elementary (Nand, And, Or, Not
    * Composite (Mux, Adder
+## Elementary logic gates: Nand
+     
